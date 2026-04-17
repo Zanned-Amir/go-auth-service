@@ -1,0 +1,44 @@
+# Binaries and coverage
+*.exe
+*.test
+*.out
+__pycache__/
+*.pyc
+
+# Go build outputs (if you keep them in repo)
+bin/
+tmp/
+
+# Logs and rotating files
+logs/
+*.log*
+*.log.*
+
+# Environment files
+.env
+.env.*
+*.env
+.env.local
+
+# IDE / editor files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Go modules / work
+go.sum
+go.work.sum
+
+# Air / dev tools outputs
+.air
+tmp/
+
+# Docker / local data (optional, but good for dev)
+postgres_data/
+redis_data/
+
+# OS / misc
+node_modules/

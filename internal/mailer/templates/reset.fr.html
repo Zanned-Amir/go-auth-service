@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <body style="font-family: Arial, sans-serif; padding: 20px">
+    <h2>Réinitialisez votre mot de passe</h2>
+    <p>
+      Nous avons reçu une demande pour réinitialiser le mot de passe de
+      <strong>{{.Email}}</strong>.
+    </p>
+    <a
+      href="{{.URL}}"
+      style="
+        display: inline-block;
+        padding: 12px 24px;
+        background: #dc2626;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+      "
+    >
+      Réinitialiser
+    </a>
+    <p style="color: #888; margin-top: 16px">Ce lien expire dans 1 heure.</p>
+  </body>
+</html>
